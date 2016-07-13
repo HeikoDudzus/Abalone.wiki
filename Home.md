@@ -5,7 +5,7 @@
 * [[Gameserver]]
 
 ## Ideen
-### Prüfung auf Trivialität des Zuges
+### Prüfung auf Art des Zuges
 
 * Bestimme Basis des Zuges: Strecke von Anfangs- bis Endposition des Zuges (Vektor)
 * Bestimme Richtung des Zuges (Vektor)
