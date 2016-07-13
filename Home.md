@@ -4,16 +4,16 @@
 
 * Bestimme Basis des Zuges: Strecke von Anfangs- bis Endposition des Zuges (Vektor)
 * Bestimme Richtung des Zuges (Vektor)
-* Prüfe, ob Basisvektor und Richtungsvektor des Zuges linear abhängig sind (Vielfache oder **Kreuzprodukt**)
- * wenn linear abhängig: trivialer Zug
- * wenn linear unabhängig: nichttrivialer Zug
+* Prüfe, ob Basisvektor und Richtungsvektor des Zuges linear abhängig sind (Vielfache oder **Determinante**)
+ * wenn linear abhängig: Längszug
+ * wenn linear unabhängig: Querzug
 
-### Trivialer Zug
+### Längszug
 * Bestimme Skalarprodukt (nachPosition - vonPosition) * Richtungsvektor
  * wenn positiv: verschiebe vonPosition in Richtung des Richtungsvektors
  * wenn negativ: verschiebe nachPosition in Richtung des Richtungsvektors
 
-### Nichttrivialer Zug
+### Querzug
 * Bestimme Länge der Basis nach der Maximum-Norm
  * wenn Länge 1: vonPosition und nachPosition in Richtung verschieben
  * wenn Länge 2: zusätzlich Mitte berechnen und drei Punkte in Richtung verschieben.
