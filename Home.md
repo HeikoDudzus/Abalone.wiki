@@ -1,4 +1,9 @@
 # Welcome to the Abalone wiki!
+
+* [[Interne Repräsentation des Spielfeldes]]
+* [[Klassifikation von Zügen]]
+* [[Gameserver]]
+
 ## Ideen
 ### Prüfung auf Trivialität des Zuges
 
