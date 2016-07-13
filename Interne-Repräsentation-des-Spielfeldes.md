@@ -2,6 +2,34 @@
 
 Siehe Kommentar zur Klasse Spiel
 
+Es gibt 6 Spielfeldraender, also 6 Bedingungen
+        hexagonal Spielfeld:
+
+        |      I  O O O O O
+        |     H  O O O O O O
+        |    G  · · O O O · · 
+        |   F  · · · · · · · · 
+        |  E  · · · · · · · · · 
+        |   D  · · · · · · · · 9
+        |    C  · · X X X · · 8
+        |     B  X X X X X X 7
+        |      A  X X X X X 6
+        |          1 2 3 4 5
+
+        orthogonalisiert:
+
+        9  I         O O O O O
+        8  H       O O O O O O
+        3  G     . . O O O . .
+        6  F   . . . . . . . .
+        5  E . . . . . . . . .
+        4  D . . . . . . . .
+        3  C . . X X X . .
+        2  B X X X X X X
+        1  A X X X X X
+        1 2 3 4 5 6 7 8 9 
+
+
 ## Pro Graph:
 * die Nachbarschaftsstruktur des hexagonalen Spielfeldes könnten in einem Graphen exakt modelliert werden
 * In der Spiellogik muss der Graph nicht traversiert werden (außer in toString())
