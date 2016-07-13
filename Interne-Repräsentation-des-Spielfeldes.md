@@ -13,7 +13,7 @@ Siehe Kommentar zur Klasse Spiel
 * Die Traversierung zur Darstellung als String wäre komplizierter
 
 ## Pro Array
-* Man kann die Klassifizierung von Spielzügen mit mathematischen Vektor-Formalismen beschreiben
+* Man kann die [[Klassifikation von Zügen]] mit mathematischen Vektor-Formalismen beschreiben
 
 ## Was gegen ein Array spricht:
 * Die orthogonale Array-Struktur geht über die hexagonale Spielfeldstruktur hinaus, z.B. die Anzahl der Nachbarn betreffend. So muss explizit eine Diagonale in der Nachbarschaftsbeziehung verboten werden.
