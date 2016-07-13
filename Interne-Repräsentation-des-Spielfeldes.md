@@ -2,8 +2,7 @@
 
 Siehe Kommentar zur Klasse Spiel
 
-Es gibt 6 Spielfeldraender, also 6 Bedingungen
-        hexagonal Spielfeld:
+        hexagonales Spielfeld:
 
         |      I  O O O O O
         |     H  O O O O O O
@@ -27,7 +26,7 @@ Es gibt 6 Spielfeldraender, also 6 Bedingungen
         3  C . . X X X . .
         2  B X X X X X X
         1  A X X X X X
-        1 2 3 4 5 6 7 8 9 
+             1 2 3 4 5 6 7 8 9 
 
 
 ## Pro Graph:
